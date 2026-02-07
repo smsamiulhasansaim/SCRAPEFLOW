@@ -1,0 +1,5 @@
+{
+  "name": "ScrapeFlow Pro - Backend Automation Dashboard",
+  "description": "A professional-grade dashboard for managing automated web scraping pipelines, data cleaning, and MySQL storage monitoring. Features real-time simulation of scraping logic using Gemini AI, structured data visualization, and pipeline logging.",
+  "requestFramePermissions": []
+}
